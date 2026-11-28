@@ -1,7 +1,7 @@
 {
   "page": "page_b",
   "type": "reel",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-11-28T15:00:00+00:00",
   "pillar": "work",
   "lang": "en",
@@ -36,5 +36,14 @@
   "ai_label": true,
   "approved_at": "2026-11-06",
   "style": "kinetic",
-  "seconds_each_static": 2.6
+  "seconds_each_static": 2.6,
+  "asset_base": "https://raw.githubusercontent.com/aayu95me-sketch/Quotes/claude/eager-bell-i41n67/assets/page_b/2026-11-28-reel-shutdown-two-minutes",
+  "audio_used": {
+    "audio_id": "2477944699150252",
+    "title": "Peaceful Piano",
+    "display_artist": "Dr. Pheel"
+  },
+  "fb_post_id": "1167594905742075",
+  "media_id": "18356883907264200",
+  "published_at": "2026-11-28T21:43:32.832274+00:00"
 }
