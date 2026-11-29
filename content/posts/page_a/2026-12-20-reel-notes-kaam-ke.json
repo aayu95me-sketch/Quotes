@@ -1,0 +1,33 @@
+{
+  "page": "page_a",
+  "type": "reel",
+  "status": "draft",
+  "publish_at": "2026-12-20T09:00:00+00:00",
+  "pillar": "study",
+  "lang": "hi",
+  "mood": "focus",
+  "seconds_each": 2.6,
+  "audio_type": "music",
+  "style": "kinetic",
+  "slides": [
+    {
+      "kind": "hook",
+      "text": "Notes *sundar* nahi, *kaam ke* banao."
+    },
+    {
+      "kind": "body",
+      "text": "Pichle chapter ke *3 sawaal* likho."
+    },
+    {
+      "kind": "body",
+      "text": "Rang kam. *Yaad* zyada."
+    },
+    {
+      "kind": "cta",
+      "text": "Follow karo. Roz ek rule.",
+      "sub": "@rozkarule"
+    }
+  ],
+  "caption": "Sundar notes nahi, kaam ke notes.\n\nTumhare notes kaise hote hain?\n\n#studytips #notes #students #hinglish\n\n#reels",
+  "ai_label": true
+}

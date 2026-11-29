@@ -1,0 +1,33 @@
+{
+  "page": "page_a",
+  "type": "reel",
+  "status": "draft",
+  "publish_at": "2026-12-21T09:00:00+00:00",
+  "pillar": "career",
+  "lang": "hi",
+  "mood": "focus",
+  "seconds_each": 2.6,
+  "audio_type": "music",
+  "style": "kinetic",
+  "slides": [
+    {
+      "kind": "hook",
+      "text": "Naukri ki *application* ignore ho rahi hai?"
+    },
+    {
+      "kind": "body",
+      "text": "Job ke *shabd* resume mein likho."
+    },
+    {
+      "kind": "body",
+      "text": "Har job ke liye *alag* version."
+    },
+    {
+      "kind": "cta",
+      "text": "Follow karo. Roz ek rule.",
+      "sub": "@rozkarule"
+    }
+  ],
+  "caption": "Resume job ke hisaab se badlo.\n\nKitni applications bheji?\n\n#jobsearch #resume #freshers #hinglish\n\n#reels",
+  "ai_label": true
+}

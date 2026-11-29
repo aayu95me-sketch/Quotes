@@ -1,0 +1,33 @@
+{
+  "page": "page_a",
+  "type": "reel",
+  "status": "draft",
+  "publish_at": "2026-12-16T09:00:00+00:00",
+  "pillar": "study",
+  "lang": "hi",
+  "mood": "focus",
+  "seconds_each": 2.6,
+  "audio_type": "music",
+  "style": "kinetic",
+  "slides": [
+    {
+      "kind": "hook",
+      "text": "Exam se *pehle raat* kya karein?"
+    },
+    {
+      "kind": "body",
+      "text": "*Naya* topic mat padho."
+    },
+    {
+      "kind": "body",
+      "text": "Formula list dekho. *Jaldi* soyo."
+    },
+    {
+      "kind": "cta",
+      "text": "Follow karo. Roz ek rule.",
+      "sub": "@rozkarule"
+    }
+  ],
+  "caption": "Raat ko revision, naya nahi. Neend zaroori hai.\n\nTumhara raat ka routine kya hai? Comment karo.\n\n#examtips #studytips #students #hinglish\n\n#reels",
+  "ai_label": true
+}

@@ -1,0 +1,33 @@
+{
+  "page": "page_a",
+  "type": "reel",
+  "status": "draft",
+  "publish_at": "2026-12-17T09:00:00+00:00",
+  "pillar": "study",
+  "lang": "hi",
+  "mood": "focus",
+  "seconds_each": 2.6,
+  "audio_type": "music",
+  "style": "kinetic",
+  "slides": [
+    {
+      "kind": "hook",
+      "text": "Padhne ke baad *5 minute* ye karo."
+    },
+    {
+      "kind": "body",
+      "text": "Bina dekhe *3 point* likho."
+    },
+    {
+      "kind": "body",
+      "text": "Jo bhoole, *wohi* dobara padho."
+    },
+    {
+      "kind": "cta",
+      "text": "Follow karo. Roz ek rule.",
+      "sub": "@rozkarule"
+    }
+  ],
+  "caption": "Yaad karna padhne se zyada kaam karta hai.\n\nAaj kaunsa topic try karoge?\n\n#studytips #activerecall #students #hinglish\n\n#reels",
+  "ai_label": true
+}

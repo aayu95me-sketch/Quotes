@@ -1,0 +1,33 @@
+{
+  "page": "page_a",
+  "type": "reel",
+  "status": "draft",
+  "publish_at": "2026-12-22T09:00:00+00:00",
+  "pillar": "study",
+  "lang": "hi",
+  "mood": "focus",
+  "seconds_each": 2.6,
+  "audio_type": "music",
+  "style": "kinetic",
+  "slides": [
+    {
+      "kind": "hook",
+      "text": "Chhutti mein *padhai* kaise karein?"
+    },
+    {
+      "kind": "body",
+      "text": "Roz *1 ghanta.* Same time."
+    },
+    {
+      "kind": "body",
+      "text": "Baaki din *free.*"
+    },
+    {
+      "kind": "cta",
+      "text": "Follow karo. Roz ek rule.",
+      "sub": "@rozkarule"
+    }
+  ],
+  "caption": "Chhoti routine chhutti mein bhi chalti hai.\n\nTumhara plan kya hai?\n\n#holidays #studytips #students #hinglish\n\n#reels",
+  "ai_label": true
+}

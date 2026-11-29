@@ -1,0 +1,33 @@
+{
+  "page": "page_a",
+  "type": "reel",
+  "status": "draft",
+  "publish_at": "2026-12-19T09:00:00+00:00",
+  "pillar": "life",
+  "lang": "hi",
+  "mood": "focus",
+  "seconds_each": 2.6,
+  "audio_type": "music",
+  "style": "kinetic",
+  "slides": [
+    {
+      "kind": "hook",
+      "text": "Group project mein *koi kaam nahi karta?*"
+    },
+    {
+      "kind": "body",
+      "text": "Kaam *likh ke* baanto."
+    },
+    {
+      "kind": "body",
+      "text": "Deadline *sabke saamne* likho."
+    },
+    {
+      "kind": "cta",
+      "text": "Follow karo. Roz ek rule.",
+      "sub": "@rozkarule"
+    }
+  ],
+  "caption": "Saaf zimmedari se group project aasan hota hai.\n\nTumhara experience kaisa raha?\n\n#groupproject #students #teamwork #hinglish\n\n#reels",
+  "ai_label": true
+}

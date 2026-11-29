@@ -1,0 +1,33 @@
+{
+  "page": "page_a",
+  "type": "reel",
+  "status": "draft",
+  "publish_at": "2026-12-18T09:00:00+00:00",
+  "pillar": "career",
+  "lang": "hi",
+  "mood": "focus",
+  "seconds_each": 2.6,
+  "audio_type": "music",
+  "style": "kinetic",
+  "slides": [
+    {
+      "kind": "hook",
+      "text": "Presentation mein *dar* lagta hai?"
+    },
+    {
+      "kind": "body",
+      "text": "Pehla *vakya* ratt lo."
+    },
+    {
+      "kind": "body",
+      "text": "Dheere bolo. *Pause* lo."
+    },
+    {
+      "kind": "cta",
+      "text": "Follow karo. Roz ek rule.",
+      "sub": "@rozkarule"
+    }
+  ],
+  "caption": "Pehla vakya taiyar ho toh dar kam hota hai.\n\nTumhara sabse bada dar kya hai?\n\n#presentation #communication #students #hinglish\n\n#reels",
+  "ai_label": true
+}
