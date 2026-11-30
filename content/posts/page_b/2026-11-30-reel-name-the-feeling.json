@@ -1,7 +1,7 @@
 {
   "page": "page_b",
   "type": "reel",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-11-30T15:00:00+00:00",
   "pillar": "psychology",
   "lang": "en",
@@ -36,5 +36,14 @@
   "ai_label": true,
   "approved_at": "2026-11-06",
   "style": "kinetic",
-  "seconds_each_static": 2.6
+  "seconds_each_static": 2.6,
+  "asset_base": "https://raw.githubusercontent.com/aayu95me-sketch/Quotes/claude/eager-bell-i41n67/assets/page_b/2026-11-30-reel-name-the-feeling",
+  "audio_used": {
+    "audio_id": "2477944699150252",
+    "title": "Peaceful Piano",
+    "display_artist": "Dr. Pheel"
+  },
+  "fb_post_id": "1524230332983759",
+  "media_id": "18064689497796641",
+  "published_at": "2026-11-30T16:52:53.538741+00:00"
 }
