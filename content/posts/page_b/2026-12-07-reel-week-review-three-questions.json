@@ -1,7 +1,7 @@
 {
   "page": "page_b",
   "type": "reel",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-07T15:00:00+00:00",
   "pillar": "habits",
   "lang": "en",
@@ -36,5 +36,14 @@
   "ai_label": true,
   "approved_at": "2026-11-08",
   "style": "kinetic",
-  "seconds_each_static": 2.6
+  "seconds_each_static": 2.6,
+  "asset_base": "https://raw.githubusercontent.com/aayu95me-sketch/Quotes/claude/eager-bell-i41n67/assets/page_b/2026-12-07-reel-week-review-three-questions",
+  "audio_used": {
+    "audio_id": "2455125054821634",
+    "title": "Reflections (Instrumental)",
+    "display_artist": "Ella Joy Meir"
+  },
+  "fb_post_id": "1865179347948628",
+  "media_id": "17948811891363163",
+  "published_at": "2026-12-07T16:56:07.548562+00:00"
 }
