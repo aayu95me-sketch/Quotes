@@ -1,13 +1,12 @@
 {
-  "generated": "2026-12-06T14:22:48.914410+00:00",
+  "generated": "2026-12-08T16:39:58.798796+00:00",
   "pages": {
     "page_a": {
       "account": {
-        "followers": 7,
-        "media": 75,
+        "followers": 8,
+        "media": 76,
         "reach_by_follow_type_1d": {
-          "FOLLOWER": 2,
-          "NON_FOLLOWER": 91
+          "NON_FOLLOWER": 45
         },
         "err": null
       },
@@ -17,7 +16,7 @@
           "type": "carousel",
           "lang": "hinglish",
           "pillar": "mind",
-          "age_h": 1105,
+          "age_h": 1155,
           "scored": true,
           "insights": {
             "reach": 4,
@@ -36,7 +35,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "career",
-          "age_h": 1080,
+          "age_h": 1130,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -55,7 +54,7 @@
           "type": "reel",
           "lang": "hinglish",
           "pillar": "focus",
-          "age_h": 1078,
+          "age_h": 1128,
           "scored": true,
           "insights": {
             "reach": 161,
@@ -75,7 +74,7 @@
           "type": "carousel",
           "lang": "hinglish",
           "pillar": "study",
-          "age_h": 1056,
+          "age_h": 1106,
           "scored": true,
           "insights": {
             "reach": 4,
@@ -94,7 +93,7 @@
           "type": "reel",
           "lang": "hinglish",
           "pillar": "calm",
-          "age_h": 1039,
+          "age_h": 1089,
           "scored": true,
           "insights": {
             "reach": 151,
@@ -114,7 +113,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "mind",
-          "age_h": 1037,
+          "age_h": 1088,
           "scored": true,
           "insights": {
             "reach": 80,
@@ -134,7 +133,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "mind",
-          "age_h": 1033,
+          "age_h": 1083,
           "scored": true,
           "insights": {
             "reach": 4,
@@ -153,7 +152,7 @@
           "type": "reel",
           "lang": "hinglish",
           "pillar": "career",
-          "age_h": 1013,
+          "age_h": 1064,
           "scored": true,
           "insights": {
             "reach": 173,
@@ -173,7 +172,7 @@
           "type": "carousel",
           "lang": "hinglish",
           "pillar": "career",
-          "age_h": 1009,
+          "age_h": 1059,
           "scored": true,
           "insights": {
             "reach": 4,
@@ -192,7 +191,7 @@
           "type": "carousel",
           "lang": "hinglish",
           "pillar": "study",
-          "age_h": 984,
+          "age_h": 1034,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -211,7 +210,7 @@
           "type": "reel",
           "lang": "hinglish",
           "pillar": "study",
-          "age_h": 988,
+          "age_h": 1039,
           "scored": true,
           "insights": {
             "reach": 146,
@@ -231,7 +230,7 @@
           "type": "reel",
           "lang": "hinglish",
           "pillar": "confident",
-          "age_h": 991,
+          "age_h": 1041,
           "scored": true,
           "insights": {
             "reach": 129,
@@ -251,7 +250,7 @@
           "type": "carousel",
           "lang": "hinglish",
           "pillar": "money",
-          "age_h": 960,
+          "age_h": 1010,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -270,7 +269,7 @@
           "type": "reel",
           "lang": "hinglish",
           "pillar": "money",
-          "age_h": 965,
+          "age_h": 1015,
           "scored": true,
           "insights": {
             "reach": 111,
@@ -290,7 +289,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "mind",
-          "age_h": 936,
+          "age_h": 987,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -309,7 +308,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "mind",
-          "age_h": 941,
+          "age_h": 991,
           "scored": true,
           "insights": {
             "reach": 96,
@@ -329,7 +328,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "study",
-          "age_h": 912,
+          "age_h": 963,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -348,7 +347,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "career",
-          "age_h": 893,
+          "age_h": 943,
           "scored": true,
           "insights": {
             "reach": 24,
@@ -368,7 +367,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "career",
-          "age_h": 888,
+          "age_h": 939,
           "scored": true,
           "insights": {
             "reach": 1,
@@ -387,7 +386,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "discipline",
-          "age_h": 865,
+          "age_h": 915,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -406,7 +405,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "life",
-          "age_h": 824,
+          "age_h": 875,
           "scored": true,
           "insights": {
             "reach": 1,
@@ -425,7 +424,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "life",
-          "age_h": 817,
+          "age_h": 868,
           "scored": true,
           "insights": {
             "reach": 153,
@@ -445,7 +444,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "money",
-          "age_h": 816,
+          "age_h": 866,
           "scored": true,
           "insights": {
             "reach": 1,
@@ -464,7 +463,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "mind",
-          "age_h": 792,
+          "age_h": 842,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -483,7 +482,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "study",
-          "age_h": 772,
+          "age_h": 823,
           "scored": true,
           "insights": {
             "reach": 202,
@@ -503,7 +502,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "study",
-          "age_h": 769,
+          "age_h": 819,
           "scored": true,
           "insights": {
             "reach": 1,
@@ -522,7 +521,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "career",
-          "age_h": 742,
+          "age_h": 792,
           "scored": true,
           "insights": {
             "reach": 1,
@@ -541,7 +540,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "discipline",
-          "age_h": 716,
+          "age_h": 767,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -560,7 +559,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "discipline",
-          "age_h": 724,
+          "age_h": 774,
           "scored": true,
           "insights": {
             "reach": 173,
@@ -580,7 +579,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "mind",
-          "age_h": 694,
+          "age_h": 744,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -599,7 +598,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "career",
-          "age_h": 669,
+          "age_h": 719,
           "scored": true,
           "insights": {
             "reach": 1,
@@ -618,7 +617,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "career",
-          "age_h": 673,
+          "age_h": 723,
           "scored": true,
           "insights": {
             "reach": 157,
@@ -638,7 +637,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "life",
-          "age_h": 645,
+          "age_h": 695,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -657,7 +656,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "study",
-          "age_h": 622,
+          "age_h": 672,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -676,7 +675,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "money",
-          "age_h": 598,
+          "age_h": 648,
           "scored": true,
           "insights": {
             "reach": 170,
@@ -696,7 +695,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "money",
-          "age_h": 598,
+          "age_h": 648,
           "scored": true,
           "insights": {
             "reach": 1,
@@ -715,7 +714,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "discipline",
-          "age_h": 570,
+          "age_h": 620,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -734,7 +733,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "career",
-          "age_h": 525,
+          "age_h": 576,
           "scored": true,
           "insights": {
             "reach": 173,
@@ -754,7 +753,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "career",
-          "age_h": 525,
+          "age_h": 576,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -773,7 +772,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "mind",
-          "age_h": 521,
+          "age_h": 571,
           "scored": true,
           "insights": {
             "reach": 1,
@@ -792,7 +791,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "life",
-          "age_h": 506,
+          "age_h": 556,
           "scored": true,
           "insights": {
             "reach": 145,
@@ -812,7 +811,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "life",
-          "age_h": 499,
+          "age_h": 549,
           "scored": true,
           "insights": {
             "reach": 1,
@@ -831,7 +830,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "study",
-          "age_h": 481,
+          "age_h": 531,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -850,7 +849,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "career",
-          "age_h": 456,
+          "age_h": 506,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -869,7 +868,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "career",
-          "age_h": 448,
+          "age_h": 498,
           "scored": true,
           "insights": {
             "reach": 13,
@@ -889,7 +888,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "discipline",
-          "age_h": 436,
+          "age_h": 486,
           "scored": true,
           "insights": {
             "reach": 136,
@@ -909,7 +908,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "discipline",
-          "age_h": 432,
+          "age_h": 483,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -928,7 +927,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "mind",
-          "age_h": 408,
+          "age_h": 458,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -947,7 +946,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "study",
-          "age_h": 347,
+          "age_h": 397,
           "scored": true,
           "insights": {
             "reach": 1,
@@ -966,7 +965,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "study",
-          "age_h": 347,
+          "age_h": 397,
           "scored": true,
           "insights": {
             "reach": 147,
@@ -986,7 +985,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "career",
-          "age_h": 347,
+          "age_h": 397,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -1005,7 +1004,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "career",
-          "age_h": 347,
+          "age_h": 397,
           "scored": true,
           "insights": {
             "reach": 17,
@@ -1025,7 +1024,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "money",
-          "age_h": 324,
+          "age_h": 374,
           "scored": true,
           "insights": {
             "reach": 1,
@@ -1044,7 +1043,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "study",
-          "age_h": 310,
+          "age_h": 361,
           "scored": true,
           "insights": {
             "reach": 1,
@@ -1063,7 +1062,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "study",
-          "age_h": 310,
+          "age_h": 361,
           "scored": true,
           "insights": {
             "reach": 148,
@@ -1083,7 +1082,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "career",
-          "age_h": 287,
+          "age_h": 337,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -1102,7 +1101,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "career",
-          "age_h": 287,
+          "age_h": 337,
           "scored": true,
           "insights": {
             "reach": 40,
@@ -1122,7 +1121,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "study",
-          "age_h": 263,
+          "age_h": 313,
           "scored": true,
           "insights": {
             "reach": 1,
@@ -1141,7 +1140,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "study",
-          "age_h": 263,
+          "age_h": 313,
           "scored": true,
           "insights": {
             "reach": 172,
@@ -1161,7 +1160,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "discipline",
-          "age_h": 239,
+          "age_h": 290,
           "scored": true,
           "insights": {
             "reach": 39,
@@ -1181,7 +1180,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "career",
-          "age_h": 215,
+          "age_h": 266,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -1200,10 +1199,10 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "career",
-          "age_h": 215,
+          "age_h": 266,
           "scored": true,
           "insights": {
-            "reach": 60,
+            "reach": 61,
             "saved": 0,
             "shares": 0,
             "likes": 0,
@@ -1220,7 +1219,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "money",
-          "age_h": 192,
+          "age_h": 243,
           "scored": true,
           "insights": {
             "reach": 132,
@@ -1240,7 +1239,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "discipline",
-          "age_h": 168,
+          "age_h": 218,
           "scored": true,
           "insights": {
             "reach": 45,
@@ -1260,7 +1259,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "discipline",
-          "age_h": 168,
+          "age_h": 218,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -1279,7 +1278,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "life",
-          "age_h": 142,
+          "age_h": 192,
           "scored": true,
           "insights": {
             "reach": 40,
@@ -1288,8 +1287,8 @@
             "likes": 0,
             "comments": 0,
             "total_interactions": 0,
-            "views": 51,
-            "ig_reels_avg_watch_time": 3917
+            "views": 53,
+            "ig_reels_avg_watch_time": 3940
           },
           "score": 0.0,
           "errors": []
@@ -1299,7 +1298,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "career",
-          "age_h": 104,
+          "age_h": 154,
           "scored": true,
           "insights": {
             "reach": 154,
@@ -1319,7 +1318,7 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "study",
-          "age_h": 75,
+          "age_h": 125,
           "scored": true,
           "insights": {
             "reach": 1,
@@ -1328,7 +1327,7 @@
             "likes": 0,
             "comments": 0,
             "total_interactions": 0,
-            "views": 8
+            "views": 9
           },
           "score": 0.0,
           "errors": []
@@ -1338,7 +1337,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "study",
-          "age_h": 75,
+          "age_h": 125,
           "scored": true,
           "insights": {
             "reach": 168,
@@ -1347,8 +1346,8 @@
             "likes": 1,
             "comments": 0,
             "total_interactions": 2,
-            "views": 196,
-            "ig_reels_avg_watch_time": 3449
+            "views": 197,
+            "ig_reels_avg_watch_time": 3440
           },
           "score": 6.0,
           "errors": []
@@ -1358,7 +1357,7 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "life",
-          "age_h": 54,
+          "age_h": 104,
           "scored": true,
           "insights": {
             "reach": 34,
@@ -1378,8 +1377,8 @@
           "type": "carousel",
           "lang": "hi",
           "pillar": "career",
-          "age_h": 44,
-          "scored": false,
+          "age_h": 95,
+          "scored": true,
           "insights": {
             "reach": 1,
             "saved": 0,
@@ -1387,7 +1386,7 @@
             "likes": 0,
             "comments": 0,
             "total_interactions": 0,
-            "views": 1
+            "views": 3
           },
           "score": 0.0,
           "errors": []
@@ -1397,8 +1396,8 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "career",
-          "age_h": 44,
-          "scored": false,
+          "age_h": 95,
+          "scored": true,
           "insights": {
             "reach": 98,
             "saved": 6,
@@ -1406,8 +1405,8 @@
             "likes": 1,
             "comments": 0,
             "total_interactions": 13,
-            "views": 118,
-            "ig_reels_avg_watch_time": 3188
+            "views": 119,
+            "ig_reels_avg_watch_time": 3168
           },
           "score": 122.4,
           "errors": []
@@ -1417,8 +1416,8 @@
           "type": "reel",
           "lang": "hi",
           "pillar": "money",
-          "age_h": 24,
-          "scored": false,
+          "age_h": 74,
+          "scored": true,
           "insights": {
             "reach": 38,
             "saved": 0,
@@ -1431,16 +1430,75 @@
           },
           "score": 0.0,
           "errors": []
+        },
+        {
+          "post": "2026-12-06-raat-overthinking",
+          "type": "carousel",
+          "lang": "hi",
+          "pillar": "mind",
+          "age_h": 50,
+          "scored": true,
+          "insights": {
+            "reach": 3,
+            "saved": 0,
+            "shares": 0,
+            "likes": 0,
+            "comments": 0,
+            "total_interactions": 0,
+            "views": 12
+          },
+          "score": 0.0,
+          "errors": []
+        },
+        {
+          "post": "2026-12-06-reel-raat-saans",
+          "type": "reel",
+          "lang": "hi",
+          "pillar": "mind",
+          "age_h": 50,
+          "scored": true,
+          "insights": {
+            "reach": 130,
+            "saved": 0,
+            "shares": 0,
+            "likes": 1,
+            "comments": 0,
+            "total_interactions": 1,
+            "views": 164,
+            "ig_reels_avg_watch_time": 6175
+          },
+          "score": 0.0,
+          "errors": []
+        },
+        {
+          "post": "2026-12-07-reel-ek-jeet",
+          "type": "reel",
+          "lang": "hi",
+          "pillar": "mind",
+          "age_h": 24,
+          "scored": false,
+          "insights": {
+            "reach": 43,
+            "saved": 0,
+            "shares": 0,
+            "likes": 0,
+            "comments": 0,
+            "total_interactions": 0,
+            "views": 54,
+            "ig_reels_avg_watch_time": 3350
+          },
+          "score": 0.0,
+          "errors": []
         }
       ]
     },
     "page_b": {
       "account": {
         "followers": 8,
-        "media": 82,
+        "media": 86,
         "reach_by_follow_type_1d": {
-          "NON_FOLLOWER": 23,
-          "FOLLOWER": 1
+          "FOLLOWER": 3,
+          "NON_FOLLOWER": 10
         },
         "err": null
       },
@@ -1450,7 +1508,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 1101,
+          "age_h": 1152,
           "scored": true,
           "insights": {
             "reach": 4,
@@ -1469,7 +1527,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "relationships",
-          "age_h": 1076,
+          "age_h": 1127,
           "scored": true,
           "insights": {
             "reach": 4,
@@ -1488,7 +1546,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "focus",
-          "age_h": 1078,
+          "age_h": 1128,
           "scored": true,
           "insights": {
             "reach": 104,
@@ -1508,7 +1566,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 1079,
+          "age_h": 1129,
           "scored": true,
           "insights": {
             "reach": 17,
@@ -1528,7 +1586,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 1053,
+          "age_h": 1104,
           "scored": true,
           "insights": {
             "reach": 4,
@@ -1547,7 +1605,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 1029,
+          "age_h": 1079,
           "scored": true,
           "insights": {
             "reach": 4,
@@ -1566,7 +1624,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 1031,
+          "age_h": 1081,
           "scored": true,
           "insights": {
             "reach": 108,
@@ -1586,7 +1644,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "calm",
-          "age_h": 1033,
+          "age_h": 1083,
           "scored": true,
           "insights": {
             "reach": 105,
@@ -1606,7 +1664,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 1007,
+          "age_h": 1057,
           "scored": true,
           "insights": {
             "reach": 107,
@@ -1626,7 +1684,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 1005,
+          "age_h": 1055,
           "scored": true,
           "insights": {
             "reach": 5,
@@ -1645,7 +1703,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 981,
+          "age_h": 1031,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -1664,7 +1722,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 982,
+          "age_h": 1033,
           "scored": true,
           "insights": {
             "reach": 56,
@@ -1684,7 +1742,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "confident",
-          "age_h": 984,
+          "age_h": 1034,
           "scored": true,
           "insights": {
             "reach": 85,
@@ -1704,7 +1762,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 957,
+          "age_h": 1007,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -1723,7 +1781,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 935,
+          "age_h": 985,
           "scored": true,
           "insights": {
             "reach": 43,
@@ -1743,7 +1801,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 933,
+          "age_h": 983,
           "scored": true,
           "insights": {
             "reach": 4,
@@ -1762,7 +1820,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "psychology",
-          "age_h": 909,
+          "age_h": 959,
           "scored": true,
           "insights": {
             "reach": 4,
@@ -1781,7 +1839,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 885,
+          "age_h": 935,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -1800,7 +1858,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 887,
+          "age_h": 937,
           "scored": true,
           "insights": {
             "reach": 35,
@@ -1820,7 +1878,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "relationships",
-          "age_h": 851,
+          "age_h": 901,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -1839,7 +1897,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 824,
+          "age_h": 875,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -1858,7 +1916,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 817,
+          "age_h": 868,
           "scored": true,
           "insights": {
             "reach": 14,
@@ -1878,7 +1936,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "psychology",
-          "age_h": 812,
+          "age_h": 863,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -1897,7 +1955,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 789,
+          "age_h": 839,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -1916,7 +1974,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "relationships",
-          "age_h": 765,
+          "age_h": 815,
           "scored": true,
           "insights": {
             "reach": 4,
@@ -1935,7 +1993,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "relationships",
-          "age_h": 766,
+          "age_h": 817,
           "scored": true,
           "insights": {
             "reach": 20,
@@ -1955,7 +2013,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "psychology",
-          "age_h": 736,
+          "age_h": 786,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -1974,7 +2032,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 716,
+          "age_h": 767,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -1993,7 +2051,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 708,
+          "age_h": 758,
           "scored": true,
           "insights": {
             "reach": 79,
@@ -2013,7 +2071,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 690,
+          "age_h": 740,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -2032,7 +2090,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "psychology",
-          "age_h": 669,
+          "age_h": 719,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -2051,7 +2109,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "psychology",
-          "age_h": 665,
+          "age_h": 715,
           "scored": true,
           "insights": {
             "reach": 21,
@@ -2071,7 +2129,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "relationships",
-          "age_h": 645,
+          "age_h": 695,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -2090,7 +2148,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 616,
+          "age_h": 667,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -2109,7 +2167,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 591,
+          "age_h": 641,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2128,7 +2186,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 597,
+          "age_h": 648,
           "scored": true,
           "insights": {
             "reach": 20,
@@ -2148,7 +2206,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "psychology",
-          "age_h": 570,
+          "age_h": 620,
           "scored": true,
           "insights": {
             "reach": 4,
@@ -2167,7 +2225,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 525,
+          "age_h": 576,
           "scored": true,
           "insights": {
             "reach": 24,
@@ -2187,7 +2245,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 525,
+          "age_h": 576,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2206,7 +2264,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "relationships",
-          "age_h": 521,
+          "age_h": 571,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2225,7 +2283,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 499,
+          "age_h": 549,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2244,7 +2302,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 492,
+          "age_h": 543,
           "scored": true,
           "insights": {
             "reach": 65,
@@ -2264,7 +2322,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "psychology",
-          "age_h": 471,
+          "age_h": 521,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2283,7 +2341,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 447,
+          "age_h": 498,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2302,7 +2360,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 436,
+          "age_h": 486,
           "scored": true,
           "insights": {
             "reach": 16,
@@ -2322,7 +2380,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 424,
+          "age_h": 475,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2341,7 +2399,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 419,
+          "age_h": 469,
           "scored": true,
           "insights": {
             "reach": 37,
@@ -2361,7 +2419,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "psychology",
-          "age_h": 400,
+          "age_h": 450,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2380,7 +2438,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 347,
+          "age_h": 397,
           "scored": true,
           "insights": {
             "reach": 57,
@@ -2400,7 +2458,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 347,
+          "age_h": 397,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2419,7 +2477,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "psychology",
-          "age_h": 337,
+          "age_h": 387,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2438,7 +2496,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "psychology",
-          "age_h": 337,
+          "age_h": 387,
           "scored": true,
           "insights": {
             "reach": 40,
@@ -2458,7 +2516,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 324,
+          "age_h": 374,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2477,7 +2535,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "relationships",
-          "age_h": 299,
+          "age_h": 350,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2496,7 +2554,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "relationships",
-          "age_h": 310,
+          "age_h": 361,
           "scored": true,
           "insights": {
             "reach": 33,
@@ -2516,7 +2574,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 278,
+          "age_h": 328,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -2535,7 +2593,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 287,
+          "age_h": 337,
           "scored": true,
           "insights": {
             "reach": 21,
@@ -2555,7 +2613,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 263,
+          "age_h": 313,
           "scored": true,
           "insights": {
             "reach": 6,
@@ -2575,7 +2633,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 254,
+          "age_h": 304,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2594,7 +2652,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 239,
+          "age_h": 290,
           "scored": true,
           "insights": {
             "reach": 14,
@@ -2614,7 +2672,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 207,
+          "age_h": 257,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2633,7 +2691,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 207,
+          "age_h": 257,
           "scored": true,
           "insights": {
             "reach": 48,
@@ -2653,7 +2711,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 185,
+          "age_h": 235,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -2673,7 +2731,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 161,
+          "age_h": 211,
           "scored": true,
           "insights": {
             "reach": 67,
@@ -2693,7 +2751,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 161,
+          "age_h": 211,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2712,7 +2770,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "psychology",
-          "age_h": 141,
+          "age_h": 192,
           "scored": true,
           "insights": {
             "reach": 4,
@@ -2732,7 +2790,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 104,
+          "age_h": 154,
           "scored": true,
           "insights": {
             "reach": 6,
@@ -2752,7 +2810,7 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 75,
+          "age_h": 125,
           "scored": true,
           "insights": {
             "reach": 2,
@@ -2771,7 +2829,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "work",
-          "age_h": 54,
+          "age_h": 104,
           "scored": true,
           "insights": {
             "reach": 3,
@@ -2780,8 +2838,8 @@
             "likes": 0,
             "comments": 0,
             "total_interactions": 0,
-            "views": 4,
-            "ig_reels_avg_watch_time": 1528
+            "views": 5,
+            "ig_reels_avg_watch_time": 1642
           },
           "score": 0.0,
           "errors": []
@@ -2791,7 +2849,7 @@
           "type": "reel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 54,
+          "age_h": 104,
           "scored": true,
           "insights": {
             "reach": 18,
@@ -2800,8 +2858,8 @@
             "likes": 0,
             "comments": 0,
             "total_interactions": 0,
-            "views": 20,
-            "ig_reels_avg_watch_time": 1574
+            "views": 21,
+            "ig_reels_avg_watch_time": 1530
           },
           "score": 0.0,
           "errors": []
@@ -2811,8 +2869,8 @@
           "type": "reel",
           "lang": "en",
           "pillar": "psychology",
-          "age_h": 44,
-          "scored": false,
+          "age_h": 95,
+          "scored": true,
           "insights": {
             "reach": 7,
             "saved": 1,
@@ -2820,8 +2878,8 @@
             "likes": 0,
             "comments": 0,
             "total_interactions": 1,
-            "views": 9,
-            "ig_reels_avg_watch_time": 3129
+            "views": 10,
+            "ig_reels_avg_watch_time": 2706
           },
           "score": 142.9,
           "errors": []
@@ -2831,8 +2889,8 @@
           "type": "carousel",
           "lang": "en",
           "pillar": "psychology",
-          "age_h": 37,
-          "scored": false,
+          "age_h": 87,
+          "scored": true,
           "insights": {
             "reach": 2,
             "saved": 0,
@@ -2850,17 +2908,76 @@
           "type": "reel",
           "lang": "en",
           "pillar": "habits",
-          "age_h": 16,
-          "scored": false,
+          "age_h": 66,
+          "scored": true,
           "insights": {
-            "reach": 23,
+            "reach": 25,
             "saved": 0,
             "shares": 0,
             "likes": 1,
             "comments": 0,
             "total_interactions": 1,
-            "views": 30,
-            "ig_reels_avg_watch_time": 2508
+            "views": 33,
+            "ig_reels_avg_watch_time": 2316
+          },
+          "score": 0.0,
+          "errors": []
+        },
+        {
+          "post": "2026-12-06-reel-specific-thanks",
+          "type": "reel",
+          "lang": "en",
+          "pillar": "relationships",
+          "age_h": 42,
+          "scored": false,
+          "insights": {
+            "reach": 10,
+            "saved": 0,
+            "shares": 0,
+            "likes": 0,
+            "comments": 0,
+            "total_interactions": 0,
+            "views": 11,
+            "ig_reels_avg_watch_time": 1374
+          },
+          "score": 0.0,
+          "errors": []
+        },
+        {
+          "post": "2026-12-06-specific-thanks-carousel",
+          "type": "carousel",
+          "lang": "en",
+          "pillar": "relationships",
+          "age_h": 42,
+          "scored": false,
+          "insights": {
+            "reach": 3,
+            "saved": 0,
+            "shares": 0,
+            "likes": 0,
+            "comments": 0,
+            "total_interactions": 0,
+            "views": 9
+          },
+          "score": 0.0,
+          "errors": []
+        },
+        {
+          "post": "2026-12-07-reel-week-review-three-questions",
+          "type": "reel",
+          "lang": "en",
+          "pillar": "habits",
+          "age_h": 24,
+          "scored": false,
+          "insights": {
+            "reach": 6,
+            "saved": 0,
+            "shares": 0,
+            "likes": 0,
+            "comments": 0,
+            "total_interactions": 0,
+            "views": 8,
+            "ig_reels_avg_watch_time": 630
           },
           "score": 0.0,
           "errors": []
