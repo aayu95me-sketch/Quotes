@@ -1,7 +1,7 @@
 {
   "page": "page_a",
   "type": "reel",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-08T09:00:00+00:00",
   "pillar": "study",
   "lang": "hi",
@@ -36,5 +36,14 @@
   "ai_label": true,
   "approved_at": "2026-11-08",
   "style": "kinetic",
-  "seconds_each_static": 2.6
+  "seconds_each_static": 2.6,
+  "asset_base": "https://raw.githubusercontent.com/aayu95me-sketch/Quotes/claude/eager-bell-i41n67/assets/page_a/2026-12-08-reel-notes-sawaal",
+  "audio_used": {
+    "audio_id": "302055452405923",
+    "title": "Me Gusta (Instrumental)",
+    "display_artist": "Giulio Cercato"
+  },
+  "fb_post_id": "1859762628576088",
+  "media_id": "18119463353158749",
+  "published_at": "2026-12-08T21:19:13.452316+00:00"
 }
