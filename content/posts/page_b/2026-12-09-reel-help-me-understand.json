@@ -1,7 +1,7 @@
 {
   "page": "page_b",
   "type": "reel",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-09T15:00:00+00:00",
   "pillar": "relationships",
   "lang": "en",
@@ -31,5 +31,14 @@
   ],
   "caption": "It asks for their view instead of defending yours.\n\nWill you try it this week?\n\n#communication #relationships #conflict #selfimprovement\n\n#reels",
   "ai_label": true,
-  "approved_at": "2026-11-15"
+  "approved_at": "2026-11-15",
+  "asset_base": "https://raw.githubusercontent.com/aayu95me-sketch/Quotes/claude/eager-bell-i41n67/assets/page_b/2026-12-09-reel-help-me-understand",
+  "audio_used": {
+    "audio_id": "2477944699150252",
+    "title": "Peaceful Piano",
+    "display_artist": "Dr. Pheel"
+  },
+  "fb_post_id": "2382994989198624",
+  "media_id": "18115209482630609",
+  "published_at": "2026-12-10T20:48:33.393437+00:00"
 }
