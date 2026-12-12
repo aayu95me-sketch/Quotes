@@ -1,7 +1,7 @@
 {
   "page": "page_b",
   "type": "reel",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-11T15:00:00+00:00",
   "pillar": "habits",
   "lang": "en",
@@ -31,5 +31,14 @@
   ],
   "caption": "\"I'll do it Tuesday at 4\" beats \"I'll try.\"\n\nWhat will you schedule?\n\n#habits #accountability #productivity #selfimprovement\n\n#reels",
   "ai_label": true,
-  "approved_at": "2026-11-15"
+  "approved_at": "2026-11-15",
+  "asset_base": "https://raw.githubusercontent.com/aayu95me-sketch/Quotes/claude/eager-bell-i41n67/assets/page_b/2026-12-11-reel-stop-saying-ill-try",
+  "audio_used": {
+    "audio_id": "859319581616251",
+    "title": "Locked and Loaded",
+    "display_artist": "Makana"
+  },
+  "fb_post_id": "29853957544242765",
+  "media_id": "17902531962682636",
+  "published_at": "2026-12-12T06:34:07.834685+00:00"
 }

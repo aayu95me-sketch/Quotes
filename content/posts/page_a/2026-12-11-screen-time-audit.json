@@ -1,7 +1,7 @@
 {
   "page": "page_a",
   "type": "carousel",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-11T13:30:00+00:00",
   "pillar": "discipline",
   "lang": "hi",
@@ -38,5 +38,9 @@
   ],
   "caption": "Number dekho, ek badlav karo.\n\nTumhara screen time kitna hai?\n\n#screentime #discipline #phoneaddiction #hinglish #youngindia",
   "ai_label": true,
-  "approved_at": "2026-11-15"
+  "approved_at": "2026-11-15",
+  "asset_base": "https://raw.githubusercontent.com/aayu95me-sketch/Quotes/claude/eager-bell-i41n67/assets/page_a/2026-12-11-screen-time-audit",
+  "fb_post_id": "1345396148663682_122122323147515383",
+  "media_id": "18153485038603099",
+  "published_at": "2026-12-12T06:32:15.055935+00:00"
 }
