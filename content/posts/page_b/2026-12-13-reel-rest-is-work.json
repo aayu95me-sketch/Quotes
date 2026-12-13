@@ -1,7 +1,7 @@
 {
   "page": "page_b",
   "type": "reel",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-13T15:00:00+00:00",
   "pillar": "habits",
   "lang": "en",
@@ -31,5 +31,14 @@
   ],
   "caption": "Rest planned in advance actually happens.\n\nWhen's yours?\n\nGeneral wellbeing information, not medical advice.\n\n#rest #burnout #habits #worklife\n\n#reels",
   "ai_label": true,
-  "approved_at": "2026-11-15"
+  "approved_at": "2026-11-15",
+  "asset_base": "https://raw.githubusercontent.com/aayu95me-sketch/Quotes/claude/eager-bell-i41n67/assets/page_b/2026-12-13-reel-rest-is-work",
+  "audio_used": {
+    "audio_id": "2901292166597584",
+    "title": "Luna",
+    "display_artist": "Scott Dugdale"
+  },
+  "fb_post_id": "1476122097310838",
+  "media_id": "18156142504510025",
+  "published_at": "2026-12-13T19:56:52.842149+00:00"
 }

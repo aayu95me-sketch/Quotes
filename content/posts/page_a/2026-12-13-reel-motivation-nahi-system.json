@@ -1,7 +1,7 @@
 {
   "page": "page_a",
   "type": "reel",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-13T09:00:00+00:00",
   "pillar": "discipline",
   "lang": "hi",
@@ -31,5 +31,14 @@
   ],
   "caption": "System motivation se zyada tikta hai.\n\nTumhara 10 minute kaunsa hai?\n\n#discipline #habits #motivation #hinglish\n\n#reels",
   "ai_label": true,
-  "approved_at": "2026-11-15"
+  "approved_at": "2026-11-15",
+  "asset_base": "https://raw.githubusercontent.com/aayu95me-sketch/Quotes/claude/eager-bell-i41n67/assets/page_a/2026-12-13-reel-motivation-nahi-system",
+  "audio_used": {
+    "audio_id": "456705843118348",
+    "title": "Winter In Delhi (feat. Nuno Silva)",
+    "display_artist": "Dhruv Goel"
+  },
+  "fb_post_id": "2190622101533970",
+  "media_id": "18273997936307274",
+  "published_at": "2026-12-13T19:54:08.457543+00:00"
 }
