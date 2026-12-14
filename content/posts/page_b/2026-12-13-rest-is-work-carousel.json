@@ -1,7 +1,7 @@
 {
   "page": "page_b",
   "type": "carousel",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-13T17:00:00+00:00",
   "pillar": "habits",
   "lang": "en",
@@ -38,5 +38,9 @@
   ],
   "caption": "Planned rest keeps work sustainable.\n\nWhen is your next rest?\n\nGeneral wellbeing information, not medical advice.\n\n#rest #burnout #worklife #habits #selfimprovement",
   "ai_label": true,
-  "approved_at": "2026-11-15"
+  "approved_at": "2026-11-15",
+  "asset_base": "https://raw.githubusercontent.com/aayu95me-sketch/Quotes/claude/eager-bell-i41n67/assets/page_b/2026-12-13-rest-is-work-carousel",
+  "fb_post_id": "1436529449539802_122116708203523675",
+  "media_id": "17962736421260378",
+  "published_at": "2026-12-14T09:59:59.553626+00:00"
 }
