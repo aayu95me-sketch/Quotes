@@ -1,7 +1,7 @@
 {
   "page": "page_b",
   "type": "reel",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-14T15:00:00+00:00",
   "pillar": "work",
   "lang": "en",
@@ -31,5 +31,14 @@
   ],
   "caption": "Quick replies now, big ones in a block.\n\nWhat's in your inbox?\n\n#email #productivity #worklife #habits\n\n#reels",
   "ai_label": true,
-  "approved_at": "2026-11-15"
+  "approved_at": "2026-11-15",
+  "asset_base": "https://raw.githubusercontent.com/aayu95me-sketch/Quotes/claude/eager-bell-i41n67/assets/page_b/2026-12-14-reel-email-two-minutes",
+  "audio_used": {
+    "audio_id": "624522329201744",
+    "title": "Moondust",
+    "display_artist": "Flow Loris"
+  },
+  "fb_post_id": "1549928937189580",
+  "media_id": "18028230488719264",
+  "published_at": "2026-12-15T08:35:47.048504+00:00"
 }
