@@ -1,7 +1,7 @@
 {
   "page": "page_b",
   "type": "reel",
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-15T15:00:00+00:00",
   "pillar": "habits",
   "lang": "en",
@@ -31,5 +31,14 @@
   ],
   "caption": "Subtraction is a productivity tool.\n\nWhat will you drop?\n\n#minimalism #habits #productivity #worklife\n\n#reels",
   "ai_label": true,
-  "approved_at": "2026-11-15"
+  "approved_at": "2026-11-15",
+  "asset_base": "https://raw.githubusercontent.com/aayu95me-sketch/Quotes/claude/eager-bell-i41n67/assets/page_b/2026-12-15-reel-drop-one-thing",
+  "audio_used": {
+    "audio_id": "1379743266787702",
+    "title": "Imagination",
+    "display_artist": "Giulio Cercato"
+  },
+  "fb_post_id": "3042292269438039",
+  "media_id": "17962207359289554",
+  "published_at": "2026-12-16T04:20:18.579032+00:00"
 }
